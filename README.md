@@ -186,7 +186,7 @@ Enrico Bergamini -  enrico.bergamini@bbraun.com
 The project is online and you can try it now following the link:
  
 
- [https://xmaslottery.github.io/](https://xmaslottery.github.io/)
+ [https://xmaslottery.github.io/]([https://xmaslottery.github.io/](https://cavimiit.github.io/ChristmasLotteryBBraun/))
 
 <p  align="right">(<a  href="#readme-top">back to top</a>)</p>
 
